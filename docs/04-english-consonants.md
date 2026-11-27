@@ -1,6 +1,8 @@
-# 英语辅音 24 个
+# 04 英语辅音（24 个）
 
-辅音按发音部位记：双唇、唇齿、齿间、齿龈、龈后、硬腭、软腭、声门。中国学习者重点攻三类：中文没有的音（θ、ð、v、ʒ）、送气与浊化差别（p/b、t/d、k/g）、词尾辅音不要吞掉也不要加元音。
+辅音按发音部位记：双唇、唇齿、齿间、齿龈、龈后、硬腭、软腭、声门。中文学习者重点攻三类：中文没有的音（θ、ð、v、ʒ）、送气与浊化差别（p/b、t/d、k/g）、词尾辅音不要吞掉也不要加元音。
+
+相关文档：[05 英语元音](05-english-vowels.md) · [06 英式与美式](06-british-vs-american.md) · [08 练习与自测](08-practice.md)
 
 | 音标 | 发音提示 | 例词 |
 |---|---|---|
@@ -41,8 +43,8 @@
 
 pen/ben、ten/den、coat/goat、fan/van、think/sink、this/dis、she/see、cheap/jeep、sin/sing、light/right。
 
-## 练习
+## 练习清单
 
-1. 每行读三遍：p b / t d / k g / f v / θ ð / s z / ʃ ʒ / tʃ dʒ。
-2. 读词：think、this、very、measure、teacher、sing、feel、right。
-3. 读句：Thank you very much. This is my brother.
+- [ ] 每行读三遍：p b / t d / k g / f v / θ ð / s z / ʃ ʒ / tʃ dʒ。
+- [ ] 读词：think、this、very、measure、teacher、sing、feel、right。
+- [ ] 读句：Thank you very much. This is the teacher.
