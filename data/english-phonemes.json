@@ -1,0 +1,236 @@
+{
+  "consonants": [
+    {
+      "ipa": "p",
+      "example": "pen"
+    },
+    {
+      "ipa": "b",
+      "example": "book"
+    },
+    {
+      "ipa": "t",
+      "example": "ten"
+    },
+    {
+      "ipa": "d",
+      "example": "dog"
+    },
+    {
+      "ipa": "k",
+      "example": "cat"
+    },
+    {
+      "ipa": "g",
+      "example": "go"
+    },
+    {
+      "ipa": "f",
+      "example": "fish"
+    },
+    {
+      "ipa": "v",
+      "example": "very"
+    },
+    {
+      "ipa": "θ",
+      "example": "think"
+    },
+    {
+      "ipa": "ð",
+      "example": "this"
+    },
+    {
+      "ipa": "s",
+      "example": "sun"
+    },
+    {
+      "ipa": "z",
+      "example": "zoo"
+    },
+    {
+      "ipa": "ʃ",
+      "example": "she"
+    },
+    {
+      "ipa": "ʒ",
+      "example": "measure"
+    },
+    {
+      "ipa": "tʃ",
+      "example": "chair"
+    },
+    {
+      "ipa": "dʒ",
+      "example": "job"
+    },
+    {
+      "ipa": "m",
+      "example": "man"
+    },
+    {
+      "ipa": "n",
+      "example": "no"
+    },
+    {
+      "ipa": "ŋ",
+      "example": "sing"
+    },
+    {
+      "ipa": "l",
+      "example": "light"
+    },
+    {
+      "ipa": "r",
+      "example": "red"
+    },
+    {
+      "ipa": "j",
+      "example": "yes"
+    },
+    {
+      "ipa": "w",
+      "example": "we"
+    },
+    {
+      "ipa": "h",
+      "example": "hat"
+    }
+  ],
+  "vowels": [
+    {
+      "ipa_uk": "iː",
+      "ipa_us": "iː",
+      "example": "see"
+    },
+    {
+      "ipa_uk": "ɪ",
+      "ipa_us": "ɪ",
+      "example": "sit"
+    },
+    {
+      "ipa_uk": "e",
+      "ipa_us": "e",
+      "example": "bed"
+    },
+    {
+      "ipa_uk": "æ",
+      "ipa_us": "æ",
+      "example": "cat"
+    },
+    {
+      "ipa_uk": "ɑː",
+      "ipa_us": "ɑː",
+      "example": "car"
+    },
+    {
+      "ipa_uk": "ɒ",
+      "ipa_us": "ɑː",
+      "example": "hot"
+    },
+    {
+      "ipa_uk": "ɔː",
+      "ipa_us": "ɔː",
+      "example": "law"
+    },
+    {
+      "ipa_uk": "ʊ",
+      "ipa_us": "ʊ",
+      "example": "book"
+    },
+    {
+      "ipa_uk": "uː",
+      "ipa_us": "uː",
+      "example": "too"
+    },
+    {
+      "ipa_uk": "ʌ",
+      "ipa_us": "ʌ",
+      "example": "cup"
+    },
+    {
+      "ipa_uk": "ɜː",
+      "ipa_us": "ɝ",
+      "example": "bird"
+    },
+    {
+      "ipa_uk": "ə",
+      "ipa_us": "ə",
+      "example": "about"
+    },
+    {
+      "ipa_uk": "eɪ",
+      "ipa_us": "eɪ",
+      "example": "day"
+    },
+    {
+      "ipa_uk": "aɪ",
+      "ipa_us": "aɪ",
+      "example": "my"
+    },
+    {
+      "ipa_uk": "ɔɪ",
+      "ipa_us": "ɔɪ",
+      "example": "boy"
+    },
+    {
+      "ipa_uk": "əʊ",
+      "ipa_us": "oʊ",
+      "example": "go"
+    },
+    {
+      "ipa_uk": "aʊ",
+      "ipa_us": "aʊ",
+      "example": "now"
+    },
+    {
+      "ipa_uk": "ɪə",
+      "ipa_us": "ɪr",
+      "example": "near"
+    },
+    {
+      "ipa_uk": "eə",
+      "ipa_us": "er",
+      "example": "hair"
+    },
+    {
+      "ipa_uk": "ʊə",
+      "ipa_us": "ʊr",
+      "example": "poor"
+    }
+  ],
+  "minimal_pairs": [
+    [
+      "sheep",
+      "ship"
+    ],
+    [
+      "fool",
+      "full"
+    ],
+    [
+      "bed",
+      "bad"
+    ],
+    [
+      "think",
+      "sink"
+    ],
+    [
+      "fan",
+      "van"
+    ],
+    [
+      "sin",
+      "sing"
+    ],
+    [
+      "light",
+      "right"
+    ],
+    [
+      "law",
+      "lot"
+    ]
+  ]
+}
