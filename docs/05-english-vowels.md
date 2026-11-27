@@ -1,6 +1,8 @@
-# 英语元音：单元音 12 个 + 双元音 8 个
+# 05 英语元音（单元音 12 个 + 双元音 8 个）
 
 英语元音靠舌位高低前后和嘴唇圆展区分。长短元音不是简单拉长：iː 与 ɪ 舌位不同，uː 与 ʊ 圆唇程度不同。先把成对元音分开，再练双元音的滑动。
+
+相关文档：[04 英语辅音](04-english-consonants.md) · [06 英式与美式](06-british-vs-american.md) · [08 练习与自测](08-practice.md)
 
 ## 单元音 12 个
 
@@ -32,7 +34,7 @@
 | eə | e 滑向 ə（英式；美式多读 er） | hair, care, there |
 | ʊə | ʊ 滑向 ə（英式；美式多读 ʊr） | poor, tour, sure |
 
-## 易混对
+## 常见易错点
 
 - iː/ɪ：sheep/ship、leave/live。ɪ 不是短 iː，舌位更松。
 - uː/ʊ：fool/full、pool/pull。ʊ 圆唇更小、更短。
@@ -42,10 +44,10 @@
 
 ## 重音与弱读
 
-英语多音节词只有一个主重音，非重读音节常弱化为 ə。photograph /ˈfəʊtəɡrɑːf/ 的后两个元音都弱。听力里听不懂弱读，是雅思丢分常见原因。练法：先找重音，再把非重读元音读轻读短。
+英语多音节词只有一个主重音，非重读音节常弱化为 ə。photograph /ˈfəʊtəɡrɑːf/ 的后两个元音都弱。听力中若听不清弱读，容易误判词边界。练法：先找重音，再把非重读元音读轻读短。
 
-## 练习
+## 练习清单
 
-1. 成对读：sheep ship / fool full / bed bad / law lot。
-2. 读词：please、fish、happy、bird、about、day、time、home。
-3. 读句：I live in a big city.（注意 live 的 ɪ 与弱读。）
+- [ ] 成对读：sheep ship / fool full / bed bad / law lot。
+- [ ] 读词：please、fish、happy、bird、about、day、time、home。
+- [ ] 读句：The city is busy.（注意 city、busy 中的 ɪ，以及 is 的弱读。）
