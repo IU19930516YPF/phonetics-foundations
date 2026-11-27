@@ -1,0 +1,274 @@
+{
+  "vowels": [
+    {
+      "jamo": "ㅏ",
+      "romanization": "a",
+      "example": "아기",
+      "example_romanization": "agi"
+    },
+    {
+      "jamo": "ㅑ",
+      "romanization": "ya",
+      "example": "야구",
+      "example_romanization": "yagu"
+    },
+    {
+      "jamo": "ㅓ",
+      "romanization": "eo",
+      "example": "어머니",
+      "example_romanization": "eomeoni"
+    },
+    {
+      "jamo": "ㅕ",
+      "romanization": "yeo",
+      "example": "여자",
+      "example_romanization": "yeoja"
+    },
+    {
+      "jamo": "ㅗ",
+      "romanization": "o",
+      "example": "오이",
+      "example_romanization": "oi"
+    },
+    {
+      "jamo": "ㅛ",
+      "romanization": "yo",
+      "example": "요리",
+      "example_romanization": "yori"
+    },
+    {
+      "jamo": "ㅜ",
+      "romanization": "u",
+      "example": "우유",
+      "example_romanization": "uyu"
+    },
+    {
+      "jamo": "ㅠ",
+      "romanization": "yu",
+      "example": "유리",
+      "example_romanization": "yuri"
+    },
+    {
+      "jamo": "ㅡ",
+      "romanization": "eu",
+      "example": "음식",
+      "example_romanization": "eumsik"
+    },
+    {
+      "jamo": "ㅣ",
+      "romanization": "i",
+      "example": "이름",
+      "example_romanization": "ireum"
+    },
+    {
+      "jamo": "ㅐ",
+      "romanization": "ae",
+      "example": "개",
+      "example_romanization": "gae"
+    },
+    {
+      "jamo": "ㅒ",
+      "romanization": "yae",
+      "example": "얘기",
+      "example_romanization": "yaegi"
+    },
+    {
+      "jamo": "ㅔ",
+      "romanization": "e",
+      "example": "세",
+      "example_romanization": "se"
+    },
+    {
+      "jamo": "ㅖ",
+      "romanization": "ye",
+      "example": "예쁘다",
+      "example_romanization": "yeppeuda"
+    },
+    {
+      "jamo": "ㅘ",
+      "romanization": "wa",
+      "example": "과일",
+      "example_romanization": "gwail"
+    },
+    {
+      "jamo": "ㅙ",
+      "romanization": "wae",
+      "example": "왜",
+      "example_romanization": "wae"
+    },
+    {
+      "jamo": "ㅚ",
+      "romanization": "oe",
+      "example": "외국",
+      "example_romanization": "oeguk"
+    },
+    {
+      "jamo": "ㅝ",
+      "romanization": "wo",
+      "example": "원",
+      "example_romanization": "won"
+    },
+    {
+      "jamo": "ㅞ",
+      "romanization": "we",
+      "example": "웨이터",
+      "example_romanization": "weiteo"
+    },
+    {
+      "jamo": "ㅟ",
+      "romanization": "wi",
+      "example": "뒤",
+      "example_romanization": "dwi"
+    },
+    {
+      "jamo": "ㅢ",
+      "romanization": "ui",
+      "example": "의사",
+      "example_romanization": "uisa"
+    }
+  ],
+  "consonants": [
+    {
+      "jamo": "ㄱ",
+      "romanization": "g/k",
+      "type": "plain",
+      "example": "가방",
+      "example_romanization": "gabang"
+    },
+    {
+      "jamo": "ㄴ",
+      "romanization": "n",
+      "type": "plain",
+      "example": "나라",
+      "example_romanization": "nara"
+    },
+    {
+      "jamo": "ㄷ",
+      "romanization": "d/t",
+      "type": "plain",
+      "example": "다리",
+      "example_romanization": "dari"
+    },
+    {
+      "jamo": "ㄹ",
+      "romanization": "r/l",
+      "type": "plain",
+      "example": "라면",
+      "example_romanization": "ramyeon"
+    },
+    {
+      "jamo": "ㅁ",
+      "romanization": "m",
+      "type": "plain",
+      "example": "마음",
+      "example_romanization": "maeum"
+    },
+    {
+      "jamo": "ㅂ",
+      "romanization": "b/p",
+      "type": "plain",
+      "example": "바다",
+      "example_romanization": "bada"
+    },
+    {
+      "jamo": "ㅅ",
+      "romanization": "s",
+      "type": "plain",
+      "example": "사람",
+      "example_romanization": "saram"
+    },
+    {
+      "jamo": "ㅇ",
+      "romanization": "-/ng",
+      "type": "plain",
+      "example": "아이",
+      "example_romanization": "ai"
+    },
+    {
+      "jamo": "ㅈ",
+      "romanization": "j",
+      "type": "plain",
+      "example": "지금",
+      "example_romanization": "jigeum"
+    },
+    {
+      "jamo": "ㅊ",
+      "romanization": "ch",
+      "type": "aspirated",
+      "example": "차",
+      "example_romanization": "cha"
+    },
+    {
+      "jamo": "ㅋ",
+      "romanization": "k",
+      "type": "aspirated",
+      "example": "커피",
+      "example_romanization": "keopi"
+    },
+    {
+      "jamo": "ㅌ",
+      "romanization": "t",
+      "type": "aspirated",
+      "example": "토끼",
+      "example_romanization": "tokki"
+    },
+    {
+      "jamo": "ㅍ",
+      "romanization": "p",
+      "type": "aspirated",
+      "example": "피자",
+      "example_romanization": "pija"
+    },
+    {
+      "jamo": "ㅎ",
+      "romanization": "h",
+      "type": "plain",
+      "example": "하늘",
+      "example_romanization": "haneul"
+    },
+    {
+      "jamo": "ㄲ",
+      "romanization": "kk",
+      "type": "tense",
+      "example": "꿈",
+      "example_romanization": "kkum"
+    },
+    {
+      "jamo": "ㄸ",
+      "romanization": "tt",
+      "type": "tense",
+      "example": "딸",
+      "example_romanization": "ttal"
+    },
+    {
+      "jamo": "ㅃ",
+      "romanization": "pp",
+      "type": "tense",
+      "example": "빵",
+      "example_romanization": "ppang"
+    },
+    {
+      "jamo": "ㅆ",
+      "romanization": "ss",
+      "type": "tense",
+      "example": "쌀",
+      "example_romanization": "ssal"
+    },
+    {
+      "jamo": "ㅉ",
+      "romanization": "jj",
+      "type": "tense",
+      "example": "짜다",
+      "example_romanization": "jjada"
+    }
+  ],
+  "batchim_sounds": [
+    "ㄱ",
+    "ㄴ",
+    "ㄷ",
+    "ㄹ",
+    "ㅁ",
+    "ㅂ",
+    "ㅇ"
+  ]
+}
